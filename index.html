@@ -38,6 +38,7 @@
         .header { text-align: center; margin-bottom: 25px; }
         .header i { font-size: 40px; color: var(--primary); margin-bottom: 10px; }
         h1 { font-size: 24px; margin: 0; color: var(--primary); }
+        p { color: #666; font-size: 14px; margin-top: 5px; }
         
         .input-group { margin-bottom: 20px; }
         label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 15px; }
@@ -49,6 +50,13 @@
             border-radius: 12px;
             font-size: 16px;
             box-sizing: border-box;
+            font-family: inherit;
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--primary);
+            outline: none;
+            background-color: #f9fbff;
         }
 
         /* עיצוב כפתורי דחיפות */
@@ -60,43 +68,4 @@
 
         .urgency-btn {
             flex: 1;
-            padding: 10px;
-            border: 2px solid #eee;
-            border-radius: 12px;
-            background: white;
-            cursor: pointer;
-            font-weight: bold;
-            transition: all 0.3s ease;
-            color: #666;
-        }
-
-        .urgency-btn:hover { background: #f9f9f9; }
-
-        /* צבעים שונים לפי בחירה */
-        .urgency-btn.active[data-level="Low"] { background: #e8f5e9; border-color: #4caf50; color: #2e7d32; }
-        .urgency-btn.active[data-level="Medium"] { background: #fff3e0; border-color: #ff9800; color: #ef6c00; }
-        .urgency-btn.active[data-level="High"] { background: #ffebee; border-color: #f44336; color: #c62828; }
-
-        .btn-submit {
-            width: 100%;
-            background: var(--primary);
-            color: white;
-            border: none;
-            padding: 15px;
-            border-radius: 12px;
-            font-size: 18px;
-            font-weight: bold;
-            cursor: pointer;
-            margin-top: 20px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 10px;
-        }
-    </style>
-</head>
-<body>
-
-<div class="container">
-    <div class="header">
-        <i class="fas fa-rocket"></i>
+            padding: 12px;
